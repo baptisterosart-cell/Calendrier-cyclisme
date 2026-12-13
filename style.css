@@ -1,0 +1,23 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, system-ui, sans-serif; background: #111; color: #fff; padding-bottom: 40px; }
+header { position: sticky; top: 0; background: #000; padding: env(safe-area-inset-top) 16px 12px; z-index: 5; border-bottom: 2px solid #ffd400; }
+h1 { font-size: 20px; padding-top: 12px; color: #ffd400; }
+#filtres { display: flex; gap: 8px; margin: 10px 0 6px; }
+#filtres button { flex: 1; padding: 8px; border: 1px solid #444; background: #222; color: #fff; border-radius: 8px; font-size: 15px; }
+#filtres button.actif { background: #ffd400; color: #000; border-color: #ffd400; font-weight: 600; }
+.avenir { font-size: 13px; color: #aaa; }
+.carte { background: #1c1c1e; margin: 12px 16px; padding: 14px; border-radius: 12px; border-left: 4px solid #ffd400; }
+.carte.femmes { border-left-color: #ff5fa2; }
+.carte.dore { background: linear-gradient(135deg, #5a4400, #2a2100); border: 2px solid #ffd400; box-shadow: 0 0 10px rgba(255, 212, 0, .45); }
+.carte.dore .nom::before { content: "★ "; color: #ffd400; }
+.carte .date { font-size: 12px; color: #aaa; }
+.carte .nom { font-size: 17px; font-weight: 600; margin: 4px 0; }
+.carte .meta { font-size: 13px; color: #ccc; }
+.cache { display: none; }
+#fiche { position: fixed; inset: 0; background: rgba(0,0,0,.85); z-index: 10; overflow-y: auto; }
+.fiche-contenu { background: #1c1c1e; margin: 40px 16px; padding: 16px; border-radius: 14px; }
+#fermer { background: #333; color: #fff; border: 0; padding: 8px 14px; border-radius: 8px; margin-bottom: 12px; }
+.fiche-contenu h2 { color: #ffd400; margin-bottom: 6px; }
+.fiche-contenu h3 { margin: 14px 0 6px; font-size: 15px; }
+.coureur { padding: 8px 0; border-bottom: 1px solid #333; font-size: 15px; }
+.lien { display: inline-block; margin-top: 12px; background: #ffd400; color: #000; padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; }
