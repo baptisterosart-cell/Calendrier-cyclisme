@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Visma Cyclisme">
+  <meta name="theme-color" content="#000000">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>Visma Cyclisme</title>
+</head>
+<body>
+  <header>
+    <h1>Visma | Lease a Bike</h1>
+    <nav id="filtres">
+      <button data-f="tous" class="actif">Tous</button>
+      <button data-f="hommes">Hommes</button>
+      <button data-f="femmes">Femmes</button>
+    </nav>
+    <select id="cat"><option value="toutes">WorldTour et ProSeries</option><option value="WT">WorldTour</option><option value="PRO">ProSeries</option><option value="CX">Cyclo-cross</option></select>
+    <label class="avenir"><input type="checkbox" id="avenir" checked> Courses à venir seulement</label>
+  </header>
+  <main id="liste"></main>
+
+  <div id="fiche" class="cache">
+    <div class="fiche-contenu">
+      <button id="fermer">Fermer</button>
+      <div id="fiche-corps"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
